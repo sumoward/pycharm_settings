@@ -2,22 +2,22 @@
   <tool name="pyflakes" description="linting" showInMainMenu="false" showInEditor="false" showInProject="false" showInSearchPopup="false" disabled="false" useConsole="true" showConsoleOnStdOut="false" showConsoleOnStdErr="false" synchronizeAfterRun="true">
     <exec>
       <option name="COMMAND" value="$USER_HOME$/.local/bin/pyflakes" />
-      <option name="PARAMETERS" />
-      <option name="WORKING_DIRECTORY" value="$USER_HOME$/.local/bin" />
+      <option name="PARAMETERS" value="$FileDir$/$FileName$" />
+      <option name="WORKING_DIRECTORY" value="$USER_HOME$/PycharmProjects/kaeg-authoring-tool/src/kaeg_authoring_tool" />
     </exec>
   </tool>
   <tool name="isort" description="linting" showInMainMenu="false" showInEditor="false" showInProject="false" showInSearchPopup="false" disabled="false" useConsole="true" showConsoleOnStdOut="false" showConsoleOnStdErr="false" synchronizeAfterRun="true">
     <exec>
       <option name="COMMAND" value="$USER_HOME$/.local/bin/isort" />
       <option name="PARAMETERS" />
-      <option name="WORKING_DIRECTORY" />
+      <option name="WORKING_DIRECTORY" value="$USER_HOME$/PycharmProjects/kaeg-authoring-tool/src/kaeg_authoring_tool" />
     </exec>
   </tool>
   <tool name="pydoc" description="linting" showInMainMenu="false" showInEditor="false" showInProject="false" showInSearchPopup="false" disabled="false" useConsole="true" showConsoleOnStdOut="false" showConsoleOnStdErr="false" synchronizeAfterRun="true">
     <exec>
       <option name="COMMAND" value="$USER_HOME$/.local/bin/pydoc" />
       <option name="PARAMETERS" />
-      <option name="WORKING_DIRECTORY" />
+      <option name="WORKING_DIRECTORY" value="$USER_HOME$/PycharmProjects/kaeg-authoring-tool/src/kaeg_authoring_tool" />
     </exec>
   </tool>
 </toolSet>
