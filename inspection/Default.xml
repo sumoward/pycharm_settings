@@ -6,7 +6,7 @@
   <inspection_tool class="PyPackageRequirementsInspection" enabled="true" level="WARNING" enabled_by_default="true">
     <option name="ignoredPackages">
       <value>
-        <list size="19">
+        <list size="21">
           <item index="0" class="java.lang.String" itemvalue="mt_settings" />
           <item index="1" class="java.lang.String" itemvalue="mt_models" />
           <item index="2" class="java.lang.String" itemvalue="django-nose" />
@@ -26,6 +26,8 @@
           <item index="16" class="java.lang.String" itemvalue="gevent" />
           <item index="17" class="java.lang.String" itemvalue="djangorestframework" />
           <item index="18" class="java.lang.String" itemvalue="msgpack" />
+          <item index="19" class="java.lang.String" itemvalue="celery" />
+          <item index="20" class="java.lang.String" itemvalue="openpyxl" />
         </list>
       </value>
     </option>
