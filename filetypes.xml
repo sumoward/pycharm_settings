@@ -4,6 +4,8 @@
     <extensionMap>
       <mapping pattern="inventory_local" type="PLAIN_TEXT" />
       <mapping ext="ext" type="PLAIN_TEXT" />
+      <mapping ext="dita" type="XML" />
+      <mapping ext="ditamap" type="XML" />
     </extensionMap>
   </component>
 </application>
