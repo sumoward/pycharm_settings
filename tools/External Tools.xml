@@ -1,23 +1,23 @@
 <toolSet name="External Tools">
   <tool name="pyflakes" description="linting" showInMainMenu="false" showInEditor="false" showInProject="false" showInSearchPopup="false" disabled="false" useConsole="true" showConsoleOnStdOut="false" showConsoleOnStdErr="false" synchronizeAfterRun="true">
     <exec>
-      <option name="COMMAND" value="$USER_HOME$/.local/bin/pyflakes" />
-      <option name="PARAMETERS" value="$FileDir$/$FileName$" />
-      <option name="WORKING_DIRECTORY" value="$USER_HOME$/PycharmProjects/kaeg-authoring-tool/src/kaeg_authoring_tool" />
+      <option name="COMMAND" value="pyflakes" />
+      <option name="PARAMETERS" value="&quot;$FilePath$&quot;" />
+      <option name="WORKING_DIRECTORY" value="$ProjectFileDir$" />
     </exec>
   </tool>
   <tool name="isort" description="linting" showInMainMenu="false" showInEditor="false" showInProject="false" showInSearchPopup="false" disabled="false" useConsole="true" showConsoleOnStdOut="false" showConsoleOnStdErr="false" synchronizeAfterRun="true">
     <exec>
-      <option name="COMMAND" value="$USER_HOME$/.local/bin/isort" />
-      <option name="PARAMETERS" value="$FilePath$" />
-      <option name="WORKING_DIRECTORY" value="$USER_HOME$/PycharmProjects/kaeg-authoring-tool/src/kaeg_authoring_tool" />
+      <option name="COMMAND" value="isort" />
+      <option name="PARAMETERS" value="&quot;$FilePath$&quot;" />
+      <option name="WORKING_DIRECTORY" value="$ProjectFileDir$" />
     </exec>
   </tool>
   <tool name="pydocstyle" description="linting" showInMainMenu="false" showInEditor="false" showInProject="false" showInSearchPopup="false" disabled="false" useConsole="true" showConsoleOnStdOut="false" showConsoleOnStdErr="false" synchronizeAfterRun="true">
     <exec>
-      <option name="COMMAND" value="$USER_HOME$/.local/bin/pydocstyle" />
+      <option name="COMMAND" value="pydocstyle" />
       <option name="PARAMETERS" />
-      <option name="WORKING_DIRECTORY" value="$USER_HOME$/PycharmProjects/kaeg-authoring-tool/src" />
+      <option name="WORKING_DIRECTORY" value="$ProjectFileDir$" />
     </exec>
   </tool>
 </toolSet>
