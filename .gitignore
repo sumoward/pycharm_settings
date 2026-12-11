@@ -1,0 +1,16 @@
+# Local IDE and connection state
+/.idea/
+/dataSources.local.xml
+/dataSources.xml
+/docker.xml
+/gerrit_settings.xml
+/jdk.table.xml
+/remote-servers.xml
+/updates.xml
+/workspace.xml
+
+# Local files and exported archives
+.DS_Store
+Thumbs.db
+.env
+*.zip
