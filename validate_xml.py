@@ -21,7 +21,7 @@ def main():
     for path in paths:
         try:
             ET.parse(root / path)
-        except (ET.ParseError, OSError) as exc:
+        except (ET.ParseError, LookupError, ValueError, OSError) as exc:
             print(f"{path}: {exc}", file=sys.stderr)
             failed = True
 
