@@ -58,3 +58,14 @@ Review `git diff --cached` before committing. Keep accounts, endpoints, Docker a
 database connections, interpreters, absolute paths, and export ZIPs local. Ignore
 rules are a safeguard, not a substitute for review. Removing settings from the
 current snapshot does not remove them from earlier commits.
+
+## Documentation
+
+- Wiki seed (to be published to the GitHub wiki): [wiki/Home.md](wiki/Home.md); once published: https://github.com/sumoward/pycharm_settings/wiki
+- Contributing: [CONTRIBUTING.md](CONTRIBUTING.md)
+- Security: [SECURITY.md](SECURITY.md)
+- Code of conduct: [CODE_OF_CONDUCT.md](CODE_OF_CONDUCT.md)
+
+## Licence
+
+MIT — see [LICENSE](LICENSE).
